@@ -15,7 +15,7 @@
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/jvrsoftware/omnistack.git
+git clone https://github.com/LoSkroefie/omnistack.git
 cd omnistack
 ```
 
@@ -207,6 +207,35 @@ mkdocs serve
 ```bash
 mkdocs build
 ```
+
+## Monitoring and Observability
+
+### Metrics
+- Prometheus metrics available at `/metrics`
+- Key metrics:
+  - Request latency
+  - Error rates
+  - Resource usage
+  - AI model performance
+  - Cache hit/miss rates
+
+### Logging
+- Structured JSON logging
+- Log levels: DEBUG, INFO, WARNING, ERROR, CRITICAL
+- Context-aware logging with request IDs
+- Log rotation and retention policies
+
+### Tracing
+- OpenTelemetry integration
+- Distributed tracing across services
+- Trace sampling configuration
+- Integration with popular tracing backends
+
+### Alerts
+- Prometheus AlertManager integration
+- Customizable alert rules
+- Multiple notification channels
+- Alert aggregation and grouping
 
 ## Local Development
 

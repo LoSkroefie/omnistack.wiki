@@ -236,7 +236,23 @@ Common HTTP Status Codes:
 
 ## API Versioning
 
-The API uses URL versioning (e.g., `/api/v1/`). Breaking changes will be introduced in new versions, while the old versions will be supported for a deprecation period.
+The API uses semantic versioning. The current version is v1.0.0.
+
+### Version Headers
+Include the API version in the request header:
+```http
+X-API-Version: v1.0
+```
+
+### Version Compatibility
+- Major version changes (v1.0 to v2.0) may include breaking changes
+- Minor version changes (v1.1 to v1.2) add functionality in a backward-compatible manner
+- Patch version changes (v1.0.1 to v1.0.2) include backward-compatible bug fixes
+
+### Deprecation Policy
+- APIs are deprecated with a minimum 6-month notice
+- Deprecated endpoints return a `Deprecation` header
+- Migration guides are provided for major version changes
 
 ## OpenAPI/Swagger Documentation
 
